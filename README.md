@@ -29,7 +29,8 @@ It integrates modern practices such as **Repository Pattern**, **Unit of Work**,
 - **Email Templates** for Forgot Password & Change Password notifications
 - **File uploads & Download** (book files)  
 - **Global Exception Middleware**  
-- **Rate Limiting**  
+- **Rate Limiting**
+- **Data Seeding** for default roles, admin user, and sample data (books, authors, categories)  
 - **Swagger / OpenAPI 3.0** documentation
 - **Enhanced Swagger Documentation** with:
   - `Swashbuckle.AspNetCore.Annotations` for rich metadata  
